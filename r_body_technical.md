@@ -95,7 +95,7 @@ Senior Network Architect and F5 Subject Matter Expert with 30+ years of hands-on
 - **SolarWinds–ServiceNow Integration:** Integrate SolarWinds monitoring with ServiceNow to keep the CMDB and incident workflows in sync with live network data.
 - **Inventory Audit:** Audit network and F5 inventory against the CMDB to find and correct gaps and stale records.
 - **F5 Upgrade Automation:** Automate F5 BIG-IP upgrades through BIG-IQ to reduce manual effort and change risk.
-- **Change Validation:** Help Rolls-Royce IT build effective pre- and post-change testing so changes are verified before and after cutover.
+- **Change Governance & Validation:** Help Rolls-Royce IT build effective pre- and post-change testing so changes are verified before and after cutover.
 
 ### Network Architecture Consultant
 
@@ -132,6 +132,8 @@ Senior Network Architect and F5 Subject Matter Expert with 30+ years of hands-on
 #### Compliance & Documentation
 
 - **Audit Readiness:** Heavy focus on documentation for FedRAMP and internal audit requirements; maintained architecture diagrams, configuration baselines, and change records
+- **IT Change Governance:** Applied change governance to F5, Cisco, and firewall work in a FedRAMP environment: CAB approval, and pre- and post-change validation.
+- **Design Documentation:** Prepared, edited, and reviewed architecture impact assessments (AIAs) and low-level designs (LLDs), authoring the DMZ, network, and load-balancing architecture in each LLD, along with change designs and implementation runbooks.
 - **Firewall Policy Management:** Conducted Checkpoint firewall policy audits; identified redundant/obsolete rules; documented security posture and recommended hardening measures
 
 ### Sr. Network Engineer (Contractor)
@@ -232,6 +234,8 @@ Senior Network Architect and F5 Subject Matter Expert with 30+ years of hands-on
 #### Operational Excellence & Team Leadership
 
 - **Change Management:** Supervised complex change processes across Load Balancers, Firewalls, DNS (Infoblox), and Proxies (Riverbed, Zscaler); trained operations teams on coexistence in multi-vendor environment
+- **IT Change Governance:** Enforced change governance for network and application delivery changes: risk assessment, peer review, CAB approval, back-out plans, and post-change verification.
+- **Design Documentation:** Prepared, edited, and reviewed architecture impact assessments (AIAs) and low-level designs (LLDs), authoring the DMZ, network, and load-balancing architecture in each LLD, along with change designs and implementation runbooks.
 - **24/7/365 Support:** Final technical escalation point for enterprise outages; incident command during critical incidents; post-mortem facilitation and remediation tracking
 - **Team Management:** Indirect management of 20+ engineers across multiple vendor teams; direct supervision of 5–10 engineers, including shifts and technical work assignments; mentored junior engineers to senior levels
 - **Technical Interviewing:** Conducted technical interviews for infrastructure department hiring; assessed candidates across network, security, and automation domains

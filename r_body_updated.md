@@ -50,7 +50,7 @@ Senior Network Architect and F5 Subject Matter Expert with 30+ years of experien
 - **SolarWinds–ServiceNow Integration:** Integrate SolarWinds monitoring with ServiceNow to keep the CMDB and incident workflows in sync with live network data.
 - **Inventory Audit:** Audit network and F5 inventory against the CMDB to find and correct gaps and stale records.
 - **F5 Upgrade Automation:** Automate F5 BIG-IP upgrades through BIG-IQ to reduce manual effort and change risk.
-- **Change Validation:** Help Rolls-Royce IT build effective pre- and post-change testing so changes are verified before and after cutover.
+- **Change Governance & Validation:** Help Rolls-Royce IT build effective pre- and post-change testing so changes are verified before and after cutover.
 
 ### Network Architecture Consultant
 
@@ -75,6 +75,8 @@ Senior Network Architect and F5 Subject Matter Expert with 30+ years of experien
 - **F5 Modernization:** Executed F5 updates and hardware/software migrations.
 - **Automation:** Utilized AI (Claude) to accelerate code migration and improve logging techniques; developed automation bridging databases to Ansible, Python, and Perl.
 - **Documentation:** Heavy focus on audit readiness and documentation for compliance.
+- **IT Change Governance:** Applied change governance to F5, Cisco, and firewall work in a FedRAMP environment: CAB approval, and pre- and post-change validation.
+- **Design Documentation:** Prepared, edited, and reviewed architecture impact assessments (AIAs) and low-level designs (LLDs), authoring the DMZ, network, and load-balancing architecture in each LLD, along with change designs and implementation runbooks.
 
 ### Sr. Network Engineer (Contractor)
 
@@ -100,6 +102,8 @@ Senior Network Architect and F5 Subject Matter Expert with 30+ years of experien
 - **Team Leadership:** Managed technical teams of 5–10 engineers, including supervision of junior staff; assigned and reviewed work, mentored staff toward senior roles, and set engineering standards.
 - **Crisis Management:** Served as the final technical escalation point for enterprise outages; interacted directly with CIOs regarding funding and architectural direction.
 - **Security & Compliance:** Enforced cipher/TLS policy to PCI standards; developed and executed plans for TLS 1.0–1.1 elimination under federal mandates.
+- **IT Change Governance:** Enforced change governance for network and application delivery changes: risk assessment, peer review, CAB approval, back-out plans, and post-change verification.
+- **Design Documentation:** Prepared, edited, and reviewed architecture impact assessments (AIAs) and low-level designs (LLDs), authoring the DMZ, network, and load-balancing architecture in each LLD, along with change designs and implementation runbooks.
 - **Unified Communications:** Architected VoIP systems (Cisco UC, Webex, MS Teams) and diagnosed QoS/DSCP issues for time-critical systems.
 - **Network Modernization:** Transitioned routing architecture to iBGP/eBGP-only for security modernization; deployed Mist wireless and massive Wi-Fi networks with captive portals.
 
