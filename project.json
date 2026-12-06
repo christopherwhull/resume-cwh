@@ -1,0 +1,518 @@
+{
+  "description": "Facts about Christopher W Hull's career that are known to be true, with the source of each. Use this as the source of truth when editing the resumes or LinkedIn.",
+  "sources": {
+    "user": "Stated directly by Christopher Hull while editing the resume (Dec 2026)",
+    "resume": "Original resume text in this repo (commit 0a8a069)",
+    "linkedin": "Christopher Hull's LinkedIn profile as pasted Dec 2026",
+    "github": "Public repositories at github.com/christopherwhull"
+  },
+  "person": {
+    "name": "Christopher W Hull",
+    "location": "La Porte, Indiana, United States",
+    "it_career_start": {
+      "value": 1997,
+      "source": "user"
+    },
+    "years_in_it": {
+      "value": "30 years",
+      "note": "Professional start 1997; independent consulting from 1993; projects back to 1989",
+      "source": "user"
+    },
+    "title_brand": {
+      "value": "Network Architecture & Engineering — F5 SME",
+      "source": "resume"
+    }
+  },
+  "education": [
+    {
+      "school": "Ball State University",
+      "degree": "B.S., Physics",
+      "years": "1989–1997",
+      "source": "linkedin"
+    }
+  ],
+  "experience": [
+    {
+      "title": "SolarWinds, F5 & CMDB Subject Matter Expert",
+      "employer": "22nd Networks",
+      "client": "Rolls-Royce North America",
+      "start": "2026-09",
+      "end": "current",
+      "facts": [
+        {
+          "fact": "Returned to the Rolls-Royce account as SolarWinds, F5 and CMDB SME",
+          "source": "user"
+        },
+        {
+          "fact": "SolarWinds to ServiceNow integrations",
+          "source": "user"
+        },
+        {
+          "fact": "Audit of inventory",
+          "source": "user"
+        },
+        {
+          "fact": "Automation of F5 upgrades with BIG-IQ",
+          "source": "user"
+        },
+        {
+          "fact": "Assisting Rolls-Royce in effective IT pre- and post-change testing",
+          "source": "user"
+        },
+        {
+          "fact": "IT change governance",
+          "source": "user"
+        },
+        {
+          "fact": "Change design, runbooks, and preparation, editing and review of architecture impact assessments (AIAs) and low-level designs (LLDs)",
+          "source": "user"
+        },
+        {
+          "fact": "Authoring the DMZ, network and load-balancing architecture in LLDs",
+          "source": "user"
+        }
+      ]
+    },
+    {
+      "title": "Network Architecture Consultant",
+      "employer": "Self-employed",
+      "start": "2025-05",
+      "end": "2026-09",
+      "source_dates": "linkedin (start), user (end)",
+      "facts": [
+        {
+          "fact": "Cisco wireless upgrade of 2,200 access points at NIPSCO",
+          "source": "user"
+        },
+        {
+          "fact": "F5 automation and upgrades",
+          "source": "linkedin"
+        },
+        {
+          "fact": "NetScout consulting",
+          "source": "linkedin"
+        }
+      ]
+    },
+    {
+      "title": "NETSCOUT SME / Consultant",
+      "employer": "CDW Enterprise Consulting",
+      "start": "2025-08",
+      "end": "2026-02",
+      "source_dates": "resume (start), user (end)",
+      "facts": [
+        {
+          "fact": "Product SME for client consulting engagements",
+          "source": "resume"
+        },
+        {
+          "fact": "Supervised creation of Statements of Work (SOW) and Bills of Materials (BOM)",
+          "source": "resume"
+        }
+      ]
+    },
+    {
+      "title": "Sr. Network Engineer, F5 Subject Matter Expert",
+      "employer": "Insight Global",
+      "client": "Rolls-Royce North America / British Telecom",
+      "start": "2024-07",
+      "end": "2025-03",
+      "source_dates": "user (start July 2024), resume (end)",
+      "facts": [
+        {
+          "fact": "Cisco (wired, wireless, ISE), F5 and Check Point firewall environments connected via FedRAMP network",
+          "source": "resume"
+        },
+        {
+          "fact": "F5 updates and hardware/software migrations, manually and with F5 Journeys",
+          "source": "resume, linkedin"
+        },
+        {
+          "fact": "F5 VPN, DNS, firewall rule audit, cloud migration and audit preparation",
+          "source": "linkedin"
+        },
+        {
+          "fact": "Cisco branch site deployment, audit and uplift, wired and wireless, across the US",
+          "source": "linkedin"
+        },
+        {
+          "fact": "Used AI (Claude) to accelerate code migration and improve logging",
+          "source": "resume"
+        },
+        {
+          "fact": "IT change governance",
+          "source": "user"
+        },
+        {
+          "fact": "Change design, runbooks, and preparation, editing and review of AIAs and LLDs, including DMZ, network and load-balancing architecture",
+          "source": "user"
+        },
+        {
+          "fact": "Development member of enterprise laptop deployments",
+          "source": "user"
+        }
+      ]
+    },
+    {
+      "title": "Sr. Network Engineer (Contractor)",
+      "employer": "HireTalent",
+      "client": "Advocate Aurora Health",
+      "start": "2024-06",
+      "end": "2024-07",
+      "facts": [
+        {
+          "fact": "Platform engineer/architect for F5 and NetScaler",
+          "source": "resume"
+        },
+        {
+          "fact": "Automation for F5 BIG-IQ and AppViewX",
+          "source": "resume"
+        }
+      ]
+    },
+    {
+      "title": "Sr. Network Engineer, Transport Security Policy Engineering",
+      "employer": "H3Technologies",
+      "client": "Verizon",
+      "start": "2023-09",
+      "end": "2024-01",
+      "source_dates": "user (start September 2023, title)",
+      "facts": [
+        {
+          "fact": "Transport Security and Audit Team",
+          "source": "linkedin"
+        },
+        {
+          "fact": "Engineering and auditing hundreds of thousands of rules across hundreds of firewalls",
+          "source": "linkedin"
+        },
+        {
+          "fact": "Automated legacy ticketing workflows with Python, Node.js and FireMon",
+          "source": "resume"
+        },
+        {
+          "fact": "Process improvement for junior engineering teams",
+          "source": "linkedin"
+        }
+      ]
+    },
+    {
+      "title": "Vice President – Network Applications Engineering, F5 SME",
+      "employer": "The Northern Trust",
+      "start": "2015-04",
+      "end": "2023-08",
+      "source_dates": "user (start April 2015)",
+      "facts": [
+        {
+          "fact": "Lead architect for F5 supporting 10k+ servers and 2k+ WIDEIPs; appliance to VIPRION to VELOS",
+          "source": "resume"
+        },
+        {
+          "fact": "Automation standards with Ansible and Terraform (Cisco ACI, BIG-IQ, Infoblox, Tufin)",
+          "source": "resume"
+        },
+        {
+          "fact": "Managed technical teams of 5 to 10 engineers, including supervision of juniors",
+          "source": "user"
+        },
+        {
+          "fact": "Final technical escalation point for enterprise outages",
+          "source": "resume"
+        },
+        {
+          "fact": "TLS 1.0–1.1 elimination and PCI cipher policy",
+          "source": "resume"
+        },
+        {
+          "fact": "Blue Coat to Zscaler migration of 30,000+ users",
+          "source": "resume (technical)"
+        },
+        {
+          "fact": "IT change governance",
+          "source": "user"
+        },
+        {
+          "fact": "Change design, runbooks, and preparation, editing and review of AIAs and LLDs, including DMZ, network and load-balancing architecture",
+          "source": "user"
+        },
+        {
+          "fact": "Development member of enterprise laptop deployments",
+          "source": "user"
+        },
+        {
+          "fact": "F5 APM/VPN with posture checking, client setup and Active Directory integration",
+          "source": "user"
+        }
+      ]
+    },
+    {
+      "title": "Network Design and Deployment Engineer",
+      "employer": "WWT / ABT",
+      "client": "77energy / Chesapeake Energy",
+      "start": "2015-03",
+      "end": "2015-04",
+      "facts": [
+        {
+          "fact": "Dual-cloud DMVPN integrating MPLS with DIA and LTE; Cisco 4451-X/4431",
+          "source": "resume, linkedin"
+        }
+      ]
+    },
+    {
+      "title": "Designated Network Engineer",
+      "employer": "APC",
+      "client": "Whirlpool / IBM",
+      "start": "2014-05",
+      "end": "2015-02",
+      "facts": [
+        {
+          "fact": "International MPLS network across 200+ sites",
+          "source": "resume"
+        },
+        {
+          "fact": "Unified SolarWinds monitoring platform",
+          "source": "resume"
+        },
+        {
+          "fact": "Configuration of NETSCOUT",
+          "source": "user"
+        },
+        {
+          "fact": "Cisco 4700 to F5 load balancer migration",
+          "source": "resume"
+        }
+      ]
+    },
+    {
+      "title": "Network Rebuild Architect",
+      "employer": "Experis",
+      "client": "United Health / Golden Rule Insurance",
+      "start": "2013-08",
+      "end": "2014-03",
+      "facts": [
+        {
+          "fact": "300-host data center rebuild in under 60 days",
+          "source": "resume"
+        },
+        {
+          "fact": "F5 active/active GTM failover; identity-based Layer 4/7 ACLs",
+          "source": "resume"
+        }
+      ]
+    },
+    {
+      "title": "Network Acceleration and Optimization Consultant",
+      "employer": "GDH Consulting",
+      "client": "State Farm",
+      "start": "2013-07",
+      "end": "2013-08",
+      "facts": [
+        {
+          "fact": "WAAS, Akamai and F5 iApps; SDN work with F5 iControl",
+          "source": "resume"
+        }
+      ]
+    },
+    {
+      "title": "F5 SME & ASA Architect",
+      "employer": "Chicago Network Services / CSC",
+      "start": "2011-06",
+      "end": "2013-05",
+      "facts": [
+        {
+          "fact": "F5 SME (LTM, GTM, APM, AAM, ASM); ASA lifecycle under DOE, DOD, HIPAA, PCI; Zurich/Farmers migration, 4,800+ Nexus ports",
+          "source": "resume"
+        }
+      ]
+    },
+    {
+      "title": "Video IP Engineering and Operations",
+      "employer": "Frontier / Verizon FiOS",
+      "start": "2010-07",
+      "end": "2011-06",
+      "facts": [
+        {
+          "fact": "Video head-end operations and multicast distribution for 200k subscribers on Cisco 6500s",
+          "source": "resume"
+        },
+        {
+          "fact": "Transition through the Verizon to Frontier spinoff",
+          "source": "resume"
+        }
+      ]
+    },
+    {
+      "title": "Global IT Service Group: Network Team",
+      "employer": "CompuCom",
+      "client": "General Electric",
+      "start": "2005-05",
+      "end": "2008-06",
+      "facts": [
+        {
+          "fact": "8,000 Cisco devices; F5 for GE Appliances and GE Lighting; EMC Smarts; zero-downtime DHCP upgrade for 15,000 devices",
+          "source": "resume"
+        }
+      ]
+    },
+    {
+      "title": "Principal Architect & Consultant",
+      "employer": "On Site Computer Company LLC",
+      "start": "1997-08",
+      "end": "2003-12",
+      "facts": [
+        {
+          "fact": "Cisco architecture, server management and web development for SMB clients",
+          "source": "resume"
+        }
+      ]
+    },
+    {
+      "title": "Independent Consultant",
+      "employer": "Various Clients",
+      "start": "1993",
+      "end": "2010",
+      "source_dates": "resume, confirmed by user (started 1993)",
+      "facts": [
+        {
+          "fact": "Staff augmentation for clients including Audiotapes.com and Lafarge North America",
+          "source": "resume"
+        },
+        {
+          "fact": "F5 support, Cisco architecture review, and VoIP/MPLS deployments",
+          "source": "resume"
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "skill": "F5 APM/VPN: posture checking, client setup, Active Directory integration",
+      "source": "user"
+    },
+    {
+      "skill": "Wireshark packet analysis, including firewalls and load balancers",
+      "source": "user"
+    },
+    {
+      "skill": "Multicast and video engineering",
+      "source": "user"
+    },
+    {
+      "skill": "AI-assisted development with Ansible, GitHub Copilot, Google Gemini and Claude since 2024",
+      "source": "user"
+    },
+    {
+      "skill": "Claude and Claude Code",
+      "source": "user"
+    },
+    {
+      "skill": "AI-assisted coding in VS Code",
+      "source": "user"
+    },
+    {
+      "skill": "3D printing and design with Fusion 360 since 2014",
+      "source": "user"
+    },
+    {
+      "skill": "Novell NetWare and other legacy platforms (kept on purpose)",
+      "source": "user"
+    },
+    {
+      "skill": "Microsoft Access development since 1993",
+      "source": "user"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Betaflight",
+      "fact": "Contributions: fast math and estimation techniques for low-end processors, including polar math",
+      "since": "2017-01",
+      "source": "user (contribution), linkedin (start date)"
+    },
+    {
+      "name": "AirSquawk",
+      "fact": "ADS-B flight tracking and analytics for PiAware",
+      "source": "github"
+    },
+    {
+      "name": "f5-ucs-backup",
+      "fact": "F5 BIG-IP UCS backup script",
+      "source": "github"
+    },
+    {
+      "name": "Sort",
+      "fact": "CPU/GPU/hybrid sort benchmark (CUDA)",
+      "source": "github"
+    },
+    {
+      "name": "xjet-swarma-video",
+      "fact": "Creator-owned video network design",
+      "source": "github"
+    }
+  ],
+  "certifications": {
+    "current": [
+      {
+        "name": "FAA Single Engine Land - SP",
+        "source": "linkedin"
+      },
+      {
+        "name": "Open Water SCUBA (YMCA)",
+        "source": "resume, linkedin"
+      },
+      {
+        "name": "US SAIL Keelboat Instructor",
+        "source": "resume, linkedin"
+      },
+      {
+        "name": "CPR and First Aid (YMCA)",
+        "source": "resume"
+      },
+      {
+        "name": "Train the Trainer (Learning Tree International)",
+        "source": "resume"
+      },
+      {
+        "name": "JNCIA candidate (Junos OS)",
+        "source": "resume"
+      }
+    ],
+    "past": [
+      {
+        "name": "Cisco CCNP, CCDP, CCSP (Security), CCSP (Sales)",
+        "source": "resume"
+      },
+      {
+        "name": "F5 Certified Product Consultant (v9, v10), F5 Certified System Engineer (v9–v11)",
+        "source": "resume"
+      },
+      {
+        "name": "Microsoft Certified Engineer, Microsoft Product Specialist",
+        "source": "resume"
+      }
+    ]
+  },
+  "volunteering": [
+    {
+      "role": "Treasurer, Producer, Light and Sound Design, Operations",
+      "organization": "Crown Point Community Theatre",
+      "years": "2010–2013",
+      "source": "linkedin"
+    }
+  ],
+  "unverified": {
+    "description": "Wording added to the resumes while editing that Christopher has not confirmed. Confirm or remove.",
+    "items": [
+      "Video role: PIM/IGMP, troubleshooting stream loss and join/leave issues",
+      "Packet analysis: Cisco ASA capture, Check Point fw monitor, Palo Alto captures, F5 ssldump",
+      "APM posture-check examples: OS, antivirus, firewall, domain membership",
+      "Monitoring & ITSM: SolarWinds NCM module",
+      "NIPSCO wireless upgrade: 'Led' (the role may differ)",
+      "Laptop deployment: packaging, testing and rollout of the F5 Edge Client",
+      "Change governance: risk assessment, peer review, CAB approval, back-out plans",
+      "3D printing: enclosures, mounts and drone parts",
+      "Claude Code: used to build AirSquawk",
+      "Pilot license: whether 'SP' means Sport Pilot or Student Pilot; instrument rating in progress"
+    ]
+  }
+}

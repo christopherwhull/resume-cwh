@@ -561,7 +561,7 @@ Complete alphabetical listing of all technologies, platforms, vendors, and tools
   - **Server OS:** NT 3.51/4.0 (1995-2004, EOS 2004), Server 2000 (2000-2010, EOS 2010), 2003 (2003-2015, EOS 2015), 2008/R2 (2008-2020, EOS 2020), 2012/R2 (2012-2023, EOS 2023), 2016 (2016-2025), 2019 (2019-2025), 2022 (2021-2025)
   - **Server Applications:** Exchange Server 6.0 onwards (2000-2021), SQL Server 6.0 through 2022+ (1997-2025), IIS (Internet Information Services) (1997-2025), Terminal Services/RDS (1998-2025), Active Directory (2000-2025), RAS (1997-2010), SMS/SCCM (2005-2025)
   - **Development:** Visual Studio 6.0 through 2024+ (1998-2025), Visual Studio Code (VSCode) (2017-Current; AI-assisted coding with Copilot and Claude Code since 2024), Visual Basic 6 (1998-2010), VB.NET (2002-2015), Visual C# (2005-2025), ASP (Active Server Pages) (1997-2010), ASP.NET (2002-2025)
-  - **Office Suite:** Word 2.0 through current (1993-2025), Excel (1993-2025), Access (1995-2025), FrontPage (1997-2006, EOS 2006), Visio 2000 through current (2000-2025), PowerPoint (1995-2025)
+  - **Office Suite:** Word 2.0 through current (1993-2025), Excel (1993-2025), Access (1993-2025), FrontPage (1997-2006, EOS 2006), Visio 2000 through current (2000-2025), PowerPoint (1995-2025)
   - **Unified Communications:** Teams (enterprise deployment) (2017-Current), Skype for Business (2015-2023)
   - **Cloud:** Azure (ExpressRoute, VNet, ARM templates, Blob Storage) (2015-Current), Office 365 (2013-Current), Entra ID (Azure AD) (2015-Current)
 - **Network General:** Sniffer (acquired by Network Associates/McAfee 1997)
@@ -645,7 +645,7 @@ Complete alphabetical listing of all technologies, platforms, vendors, and tools
 ### Database Systems
 
 - **IBM:** AS/400 (1997-2010), DB2 (2005-2015), zSeries mainframe databases (2005-2010)
-- **Microsoft:** SQL Server 6.0 through 2022+ (1997-2025), Access (1995-2025)
+- **Microsoft:** SQL Server 6.0 through 2022+ (1997-2025), Access (1993-2025)
 - **MySQL:** Open-source relational database (1999-2025)
 - **Oracle:** Enterprise database, PL/SQL (2000-2020)
 - **PostgreSQL:** Open-source object-relational database (2010-2025)
