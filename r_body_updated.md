@@ -15,6 +15,7 @@ Senior Network Architect and F5 Subject Matter Expert with 30+ years of experien
 ### F5 & Load Balancing
 
 - **Expert Design & Operation:** BIG-IP LTM, GTM/DNS, ASM/Advanced WAF, APM.
+- **Remote Access (APM/VPN):** F5 APM SSL VPN with endpoint posture checking, BIG-IP Edge Client setup and rollout, and Active Directory integration for authentication and group-based access policies.
 - **Advanced Configuration:** Custom iRules/iApps, SSL/TLS offload, traffic steering.
 - **Lifecycle Management:** Migration planning (r-Series, i-Series), upgrades, and HA pair management.
 - **Management:** BIG-IQ Centralized Management.
@@ -72,10 +73,11 @@ Senior Network Architect and F5 Subject Matter Expert with 30+ years of experien
 *Rolls-Royce North America / British Telecom (via Insight Global) | July 2024 – March 2025*
 
 - **Hybrid Cloud Operations:** Managed design, deployment, and operations for Cisco (Wired, Wireless, ISE), F5, and Check Point Firewall environments connected via FedRAMP network.
-- **F5 Modernization:** Executed F5 updates and hardware/software migrations.
+- **F5 Modernization:** Executed F5 updates and hardware/software migrations, and supported F5 APM VPN remote access.
 - **Automation:** Utilized AI (Claude) to accelerate code migration and improve logging techniques; developed automation bridging databases to Ansible, Python, and Perl.
 - **Documentation:** Heavy focus on audit readiness and documentation for compliance.
 - **IT Change Governance:** Applied change governance to F5, Cisco, and firewall work in a FedRAMP environment: CAB approval, and pre- and post-change validation.
+- **Laptop Deployment:** Member of the enterprise laptop deployment development team, working with desktop engineering to package, test, and roll out the F5 BIG-IP Edge Client and VPN configuration to enterprise laptops.
 - **Design Documentation:** Prepared, edited, and reviewed architecture impact assessments (AIAs) and low-level designs (LLDs), authoring the DMZ, network, and load-balancing architecture in each LLD, along with change designs and implementation runbooks.
 
 ### Sr. Network Engineer (Contractor)
@@ -103,6 +105,7 @@ Senior Network Architect and F5 Subject Matter Expert with 30+ years of experien
 - **Crisis Management:** Served as the final technical escalation point for enterprise outages; interacted directly with CIOs regarding funding and architectural direction.
 - **Security & Compliance:** Enforced cipher/TLS policy to PCI standards; developed and executed plans for TLS 1.0–1.1 elimination under federal mandates.
 - **IT Change Governance:** Enforced change governance for network and application delivery changes: risk assessment, peer review, CAB approval, back-out plans, and post-change verification.
+- **Laptop Deployment:** Member of the enterprise laptop deployment development team, working with desktop engineering to package, test, and roll out the F5 BIG-IP Edge Client and VPN configuration to enterprise laptops.
 - **Design Documentation:** Prepared, edited, and reviewed architecture impact assessments (AIAs) and low-level designs (LLDs), authoring the DMZ, network, and load-balancing architecture in each LLD, along with change designs and implementation runbooks.
 - **Unified Communications:** Architected VoIP systems (Cisco UC, Webex, MS Teams) and diagnosed QoS/DSCP issues for time-critical systems.
 - **Network Modernization:** Transitioned routing architecture to iBGP/eBGP-only for security modernization; deployed Mist wireless and massive Wi-Fi networks with captive portals.

@@ -20,6 +20,7 @@ Senior Network Architect and F5 Subject Matter Expert with 30+ years of hands-on
 
 - **Platform Architecture:** Complete lifecycle management from physical appliances through VIPRION chassis to VELOS modular architecture; designed and executed multi-generation migrations across 3 data centers with zero business impact
 - **Modules & Features:** Expert-level implementation of LTM (Local Traffic Manager), GTM/DNS (Global Traffic Manager), ASM/Advanced WAF (Web Application Firewall), APM (Access Policy Manager with dynamic ACLs based on identity), AAM (Application Acceleration Manager)
+- **Remote Access (APM/VPN):** F5 APM SSL VPN design and operation: endpoint posture checking (OS, antivirus, firewall, and domain membership checks), BIG-IP Edge Client setup and rollout, Active Directory integration for authentication and group-based access policies, and identity-based Layer 4/7 access control
 - **High Availability:** Active-active and active-standby HA pair configurations, GTM-based GSLB (Global Server Load Balancing) with health monitoring, sub-second failover mechanisms, 99.99% uptime SLA achievement
 - **Automation & Orchestration:** AS3 (Application Services 3) declarative configuration, Declarative Onboarding (DO), TMSH scripting for bulk operations, BIG-IQ centralized management for 35+ device clusters
 - **Custom Development:** iRules development for complex traffic steering and content manipulation, iApps template creation for standardized application deployments, REST API integration for CI/CD pipelines
@@ -133,6 +134,7 @@ Senior Network Architect and F5 Subject Matter Expert with 30+ years of hands-on
 
 - **Audit Readiness:** Heavy focus on documentation for FedRAMP and internal audit requirements; maintained architecture diagrams, configuration baselines, and change records
 - **IT Change Governance:** Applied change governance to F5, Cisco, and firewall work in a FedRAMP environment: CAB approval, and pre- and post-change validation.
+- **Laptop Deployment:** Member of the enterprise laptop deployment development team, working with desktop engineering to package, test, and roll out the F5 BIG-IP Edge Client and VPN configuration to enterprise laptops.
 - **Design Documentation:** Prepared, edited, and reviewed architecture impact assessments (AIAs) and low-level designs (LLDs), authoring the DMZ, network, and load-balancing architecture in each LLD, along with change designs and implementation runbooks.
 - **Firewall Policy Management:** Conducted Checkpoint firewall policy audits; identified redundant/obsolete rules; documented security posture and recommended hardening measures
 
@@ -235,6 +237,7 @@ Senior Network Architect and F5 Subject Matter Expert with 30+ years of hands-on
 
 - **Change Management:** Supervised complex change processes across Load Balancers, Firewalls, DNS (Infoblox), and Proxies (Riverbed, Zscaler); trained operations teams on coexistence in multi-vendor environment
 - **IT Change Governance:** Enforced change governance for network and application delivery changes: risk assessment, peer review, CAB approval, back-out plans, and post-change verification.
+- **Laptop Deployment:** Member of the enterprise laptop deployment development team, working with desktop engineering to package, test, and roll out the F5 BIG-IP Edge Client and VPN configuration to enterprise laptops.
 - **Design Documentation:** Prepared, edited, and reviewed architecture impact assessments (AIAs) and low-level designs (LLDs), authoring the DMZ, network, and load-balancing architecture in each LLD, along with change designs and implementation runbooks.
 - **24/7/365 Support:** Final technical escalation point for enterprise outages; incident command during critical incidents; post-mortem facilitation and remediation tracking
 - **Team Management:** Indirect management of 20+ engineers across multiple vendor teams; direct supervision of 5–10 engineers, including shifts and technical work assignments; mentored junior engineers to senior levels
