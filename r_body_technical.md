@@ -436,6 +436,10 @@ Provided expert staff augmentation for clients including Audiotapes.com and Lafa
   - Enabled rapid site deployment: new office connectivity achievable in 2 weeks vs. 12+ weeks for MPLS provisioning
   - Positioned enterprise for cloud-first architecture with secure, scalable WAN connectivity
 
+## Education
+
+**Ball State University** — B.S., Physics
+
 ## Certifications
 
 - **Juniper:** JNCIA Candidate (Junos OS)

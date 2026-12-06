@@ -156,6 +156,10 @@ Designed Cisco networks for small and mid-size clients of up to 500 desktops and
 
 Provided expert staff augmentation for clients including Audiotapes.com and Lafarge North America, specializing in F5 support, Cisco architecture review, and VoIP/MPLS deployments.
 
+## Education
+
+**Ball State University** — B.S., Physics
+
 ## Certifications
 
 - **Juniper:** JNCIA Candidate (Junos OS)
