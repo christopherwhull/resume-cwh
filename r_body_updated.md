@@ -23,6 +23,7 @@ Senior Network Architect and F5 Subject Matter Expert with 30 years of experienc
 ### Network Architecture
 
 - **Cisco Data Center:** ACI fabric design (Tenants, VRFs, BDs, EPGs), L3Out, EVPN/VXLAN, Multi-Site.
+- **Cloud & Security:** Azure (ExpressRoute, VNet, Entra ID) and AWS (VPC, Transit Gateway, Direct Connect) hybrid connectivity; Zscaler ZIA/ZPA zero trust access; SAML SSO and identity-based policy.
 - **Campus & Identity:** Cisco ISE design/ops, 802.1X/MAB, TrustSec/SGT, pxGrid, NAC integration.
 - **Wireless:** End-to-end implementation, RF planning, and controller/AP rollout.
 - **Multicast & Video:** IP multicast (PIM, IGMP) and carrier-scale video transport.
@@ -104,6 +105,7 @@ Senior Network Architect and F5 Subject Matter Expert with 30 years of experienc
 - **Team Leadership:** Managed technical teams of 5–10 engineers, including supervision of junior staff; assigned and reviewed work, mentored staff toward senior roles, and set engineering standards.
 - **Crisis Management:** Served as the final technical escalation point for enterprise outages; interacted directly with CIOs regarding funding and architectural direction.
 - **Security & Compliance:** Enforced cipher/TLS policy to PCI standards; developed and executed plans for TLS 1.0–1.1 elimination under federal mandates.
+- **Zscaler Migration:** Migrated 30,000+ users from Blue Coat proxies to Zscaler with zero major incidents, integrating Azure AD SAML SSO and user/group-based policy.
 - **IT Change Governance:** Enforced change governance for network and application delivery changes: risk assessment, peer review, CAB approval, back-out plans, and post-change verification.
 - **Laptop Deployment:** Member of the enterprise laptop deployment development team, working with desktop engineering to package, test, and roll out the F5 BIG-IP Edge Client and VPN configuration to enterprise laptops.
 - **Design Documentation:** Prepared, edited, and reviewed architecture impact assessments (AIAs) and low-level designs (LLDs), authoring the DMZ, network, and load-balancing architecture in each LLD, along with change designs and implementation runbooks.
