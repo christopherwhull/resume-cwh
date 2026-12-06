@@ -270,7 +270,7 @@ Senior Network Architect and F5 Subject Matter Expert with 30+ years of hands-on
 #### Technology Migrations
 
 - **Cisco 4700 ACE → F5 Migration:** Planned and scripted migration from Cisco ACE load balancers to F5 BIG-IP; developed conversion tools and validation procedures
-- **NETSCOUT Deployment:** Implemented NETSCOUT probes, servers, and InfiniStream collectors for application performance monitoring; packet-level visibility into Citrix, web servers, database traffic
+- **NETSCOUT Deployment & Configuration:** Implemented and configured NETSCOUT probes, servers, and InfiniStream collectors for application performance monitoring; packet-level visibility into Citrix, web servers, database traffic
 - **Network Stack:** Daily troubleshooting of LWAP controllers, Cisco 4700 load balancers, Nexus 7k/6k/5k/2k, ASR and classic routers; ASA firewalls of all sizes; VMware networking issues
 
 ### Network Rebuild Architect
@@ -619,7 +619,7 @@ Complete alphabetical listing of all technologies, platforms, vendors, and tools
 - **Qualys:** SSL Labs (certificate and TLS scanning)
 - **Splunk:** Log management and SIEM
 - **Syslog-ng:** Log aggregation
-- **Wireshark / Ethereal:** Packet capture and analysis (expert-level)
+- **Wireshark / Ethereal:** Packet capture and analysis (expert-level), including captures taken on firewalls (Cisco ASA capture, Check Point fw monitor, Palo Alto packet capture) and F5 load balancers (tcpdump with TMM and client/server-side flow detail, ssldump for TLS decryption)
 - **Zabbix:** Enterprise monitoring
 - **Zenoss:** Network monitoring
 

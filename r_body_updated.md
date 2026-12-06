@@ -25,6 +25,7 @@ Senior Network Architect and F5 Subject Matter Expert with 30+ years of experien
 - **Campus & Identity:** Cisco ISE design/ops, 802.1X/MAB, TrustSec/SGT, pxGrid, NAC integration.
 - **Wireless:** End-to-end implementation, RF planning, and controller/AP rollout.
 - **Multicast & Video:** IP multicast (PIM, IGMP) and carrier-scale video transport.
+- **Packet Analysis:** Expert-level Wireshark/tcpdump troubleshooting across the path: on-box captures on firewalls (Cisco ASA capture, Check Point fw monitor, Palo Alto) and load balancers (F5 tcpdump with TMM/peer-side detail, ssldump for TLS decryption), plus Gigamon TAPs, SPAN/RSPAN, and NETSCOUT nGeniusOne.
 
 ### Automation & DevOps
 
@@ -107,6 +108,7 @@ Senior Network Architect and F5 Subject Matter Expert with 30+ years of experien
 
 - **Global Support:** Provided expert troubleshooting for an international MPLS network across 200+ sites.
 - **Monitoring:** Built a unified SolarWinds monitoring platform, integrating Visio for automated mapping and improving incident response.
+- **NETSCOUT:** Deployed and configured NETSCOUT probes, servers, and InfiniStream collectors for packet-level application performance monitoring (Citrix, web, and database traffic).
 - **Optimization:** Managed WAN acceleration (Riverbed/Cisco WAAS) and migrated load balancing from Cisco 4700 to F5.
 
 ### Network Rebuild Architect
