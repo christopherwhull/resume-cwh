@@ -97,6 +97,14 @@ Senior Network Architect and F5 Subject Matter Expert with 30+ years of hands-on
 - **F5 Upgrade Automation:** Automate F5 BIG-IP upgrades through BIG-IQ to reduce manual effort and change risk.
 - **Change Validation:** Help Rolls-Royce IT build effective pre- and post-change testing so changes are verified before and after cutover.
 
+### Network Architecture Consultant
+
+*Self-employed | May 2025 – Sept 2026*
+
+- **Wireless Modernization:** Led a Cisco wireless upgrade of 2,200 access points for NIPSCO (Northern Indiana Public Service Company).
+- **F5 Consulting:** F5 automation and upgrades for client environments.
+- **NETSCOUT Consulting:** NETSCOUT deployment and performance monitoring engagements.
+
 ### NETSCOUT & F5 SME / Consultant
 
 *CDW Enterprise Consulting | Aug 2025 – Feb 2026*
