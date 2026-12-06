@@ -57,7 +57,7 @@ Senior Network Architect and F5 Subject Matter Expert with 30+ years of hands-on
 - **Terraform:** Provider usage for F5 (AS3/DO), Cisco ACI, Infoblox, cloud platforms (Azure); state management and remote backends; workspace strategies for environment separation
 - **CI/CD Integration:** GitLab/GitHub Actions pipelines, automated linting (ansible-lint, tflint), validation testing, drift detection, automated rollback procedures
 - **Scripting:** Python (network automation libraries: netmiko, NAPALM, paramiko), Perl, PowerShell, Bash; REST API consumption and development
-- **AI-Assisted Development:** Developing with AI toolsets since 2024 (Ansible, GitHub Copilot, Google Gemini, Claude) for accelerated code generation; established validation and peer review workflows; developed policies for responsible AI use in infrastructure automation
+- **AI-Assisted Development:** Developing with AI toolsets since 2024, including AI-assisted coding in VS Code with GitHub Copilot, Claude and Claude Code, Google Gemini, and Ansible, for accelerated code generation; established validation and peer review workflows; developed policies for responsible AI use in infrastructure automation
 - **Multi-Source Truth Integration:** Automated synchronization between Infoblox DDI, Cisco ISE identity stores, SolarWinds CMDB, DNS/DHCP systems, and network device configurations
 - **Version Control:** Git workflows (feature branching, pull requests, code reviews), GitOps principles, infrastructure change management
 
@@ -560,7 +560,7 @@ Complete alphabetical listing of all technologies, platforms, vendors, and tools
   - **Desktop OS:** Windows 3.1 (1993-1995), 95 (1995-2001), 98 (1998-2006), NT Workstation (1997-2004), 2000 (2000-2010, EOS 2010), XP (2001-2014, EOS 2014), Vista (2007-2012), 7 (2009-2020), 8/8.1 (2012-2016), 10 (2015-2025), 11 (2021-2025)
   - **Server OS:** NT 3.51/4.0 (1995-2004, EOS 2004), Server 2000 (2000-2010, EOS 2010), 2003 (2003-2015, EOS 2015), 2008/R2 (2008-2020, EOS 2020), 2012/R2 (2012-2023, EOS 2023), 2016 (2016-2025), 2019 (2019-2025), 2022 (2021-2025)
   - **Server Applications:** Exchange Server 6.0 onwards (2000-2021), SQL Server 6.0 through 2022+ (1997-2025), IIS (Internet Information Services) (1997-2025), Terminal Services/RDS (1998-2025), Active Directory (2000-2025), RAS (1997-2010), SMS/SCCM (2005-2025)
-  - **Development:** Visual Studio 6.0 through 2024+ (1998-2025), Visual Studio Code (VSCode) (2017-2025), Visual Basic 6 (1998-2010), VB.NET (2002-2015), Visual C# (2005-2025), ASP (Active Server Pages) (1997-2010), ASP.NET (2002-2025)
+  - **Development:** Visual Studio 6.0 through 2024+ (1998-2025), Visual Studio Code (VSCode) (2017-Current; AI-assisted coding with Copilot and Claude Code since 2024), Visual Basic 6 (1998-2010), VB.NET (2002-2015), Visual C# (2005-2025), ASP (Active Server Pages) (1997-2010), ASP.NET (2002-2025)
   - **Office Suite:** Word 2.0 through current (1993-2025), Excel (1993-2025), Access (1995-2025), FrontPage (1997-2006, EOS 2006), Visio 2000 through current (2000-2025), PowerPoint (1995-2025)
   - **Unified Communications:** Teams (enterprise deployment) (2017-Current), Skype for Business (2015-2023)
   - **Cloud:** Azure (ExpressRoute, VNet, ARM templates, Blob Storage) (2015-Current), Office 365 (2013-Current), Entra ID (Azure AD) (2015-Current)
@@ -685,7 +685,7 @@ Complete alphabetical listing of all technologies, platforms, vendors, and tools
 
 Developing with AI toolsets since 2024.
 
-- **Anthropic:** Claude (AI-assisted code generation and validation)
+- **Anthropic:** Claude and Claude Code (AI-assisted code generation, validation, and agentic development; used to build AirSquawk and to maintain this resume)
 - **GitHub Copilot:** AI pair programming
 - **Ansible:** AI-assisted Ansible playbook and task generation
 - **Google:** Gemini (AI-assisted code generation and research)
