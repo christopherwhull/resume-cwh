@@ -134,7 +134,7 @@ Senior Network Architect and F5 Subject Matter Expert with 30+ years of hands-on
 - **BIG-IQ Orchestration:** Designed BIG-IQ management architecture for 20+ BIG-IP devices; automated device onboarding and configuration synchronization
 - **AppViewX Integration:** Implemented AppViewX ADC+ for certificate lifecycle management and multi-vendor ADC orchestration; integrated with enterprise PKI and ServiceNow CMDB
 
-### Network Engineer, Transport Security Policy Engineering
+### Sr. Network Engineer, Transport Security Policy Engineering
 
 *H3Technologies / Verizon (Contractor) | Sept 2023 – Jan 2024*
 

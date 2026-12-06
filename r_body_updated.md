@@ -75,7 +75,7 @@ Senior Network Architect and F5 Subject Matter Expert with 30+ years of experien
 - Designated Platform Engineer/Architect for F5 and NetScaler platforms.
 - Implemented automation for F5 BIG-IQ and AppViewX systems.
 
-### Network Engineer (Policy Engineering)
+### Sr. Network Engineer, Transport Security Policy Engineering
 
 *H3Technologies / Verizon | Sept 2023 – Jan 2024*
 
