@@ -32,7 +32,7 @@ Senior Network Architect and F5 Subject Matter Expert with 30+ years of experien
 
 - **Infrastructure as Code:** Ansible and Terraform for provisioning F5 and network configs.
 - **CI/CD & Governance:** Pipeline integration, linting, testing, drift detection, and secret management.
-- **AI-Assisted Development:** Developing with AI toolsets since 2024 (Red Hat Ansible Lightspeed, GitHub Copilot, Google Gemini, Claude) for accelerated Python and Ansible playbook creation.
+- **AI-Assisted Development:** Developing with AI toolsets since 2024 (Ansible, GitHub Copilot, Google Gemini, Claude) for accelerated Python and Ansible playbook creation.
 - **Monitoring & ITSM:** SolarWinds (NPM/NCM), ServiceNow CMDB integration, inventory audit and governance.
 
 ### Leadership & Standards

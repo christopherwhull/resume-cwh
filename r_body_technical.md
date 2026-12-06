@@ -57,7 +57,7 @@ Senior Network Architect and F5 Subject Matter Expert with 30+ years of hands-on
 - **Terraform:** Provider usage for F5 (AS3/DO), Cisco ACI, Infoblox, cloud platforms (Azure); state management and remote backends; workspace strategies for environment separation
 - **CI/CD Integration:** GitLab/GitHub Actions pipelines, automated linting (ansible-lint, tflint), validation testing, drift detection, automated rollback procedures
 - **Scripting:** Python (network automation libraries: netmiko, NAPALM, paramiko), Perl, PowerShell, Bash; REST API consumption and development
-- **AI-Assisted Development:** Developing with AI toolsets since 2024 (Red Hat Ansible Lightspeed, GitHub Copilot, Google Gemini, Claude) for accelerated code generation; established validation and peer review workflows; developed policies for responsible AI use in infrastructure automation
+- **AI-Assisted Development:** Developing with AI toolsets since 2024 (Ansible, GitHub Copilot, Google Gemini, Claude) for accelerated code generation; established validation and peer review workflows; developed policies for responsible AI use in infrastructure automation
 - **Multi-Source Truth Integration:** Automated synchronization between Infoblox DDI, Cisco ISE identity stores, SolarWinds CMDB, DNS/DHCP systems, and network device configurations
 - **Version Control:** Git workflows (feature branching, pull requests, code reviews), GitOps principles, infrastructure change management
 
@@ -687,7 +687,7 @@ Developing with AI toolsets since 2024.
 
 - **Anthropic:** Claude (AI-assisted code generation and validation)
 - **GitHub Copilot:** AI pair programming
-- **Red Hat Ansible Lightspeed:** AI-generated Ansible playbooks and tasks
+- **Ansible:** AI-assisted Ansible playbook and task generation
 - **Google:** Gemini (AI-assisted code generation and research)
 - **OpenAI:** ChatGPT (operational use for research)
 
