@@ -57,7 +57,7 @@ Senior Network Architect and F5 Subject Matter Expert with 30+ years of hands-on
 - **Terraform:** Provider usage for F5 (AS3/DO), Cisco ACI, Infoblox, cloud platforms (Azure); state management and remote backends; workspace strategies for environment separation
 - **CI/CD Integration:** GitLab/GitHub Actions pipelines, automated linting (ansible-lint, tflint), validation testing, drift detection, automated rollback procedures
 - **Scripting:** Python (network automation libraries: netmiko, NAPALM, paramiko), Perl, PowerShell, Bash; REST API consumption and development
-- **AI-Assisted Development:** Pioneered use of Claude and GitHub Copilot for accelerated code generation; established validation and peer review workflows; developed policies for responsible AI use in infrastructure automation
+- **AI-Assisted Development:** Developing with AI toolsets since 2024 (Red Hat Ansible Lightspeed, GitHub Copilot, Google Gemini, Claude) for accelerated code generation; established validation and peer review workflows; developed policies for responsible AI use in infrastructure automation
 - **Multi-Source Truth Integration:** Automated synchronization between Infoblox DDI, Cisco ISE identity stores, SolarWinds CMDB, DNS/DHCP systems, and network device configurations
 - **Version Control:** Git workflows (feature branching, pull requests, code reviews), GitOps principles, infrastructure change management
 
@@ -621,7 +621,7 @@ Complete alphabetical listing of all technologies, platforms, vendors, and tools
 - **Ansible:** Playbooks, Roles, Ansible Tower, AWX, Galaxy, ansible-lint (2016-2025)
 - **Docker:** Containerization (2018-2025)
 - **Git:** Version control, GitHub, GitLab, Bitbucket (2012-2025)
-- **GitHub:** GitHub Actions (CI/CD) (2020-2025), Copilot (AI-assisted coding) (2023-2025)
+- **GitHub:** GitHub Actions (CI/CD) (2020-2025), Copilot (AI-assisted coding) (2024-Current)
 - **GitLab:** GitLab CI/CD pipelines, runners (2018-2025)
 - **HashiCorp:**
   - **Terraform:** Infrastructure-as-Code, Terraform Enterprise, multiple providers (F5, Cisco ACI, Infoblox, Azure, AWS), tflint (2018-2025)
@@ -683,8 +683,12 @@ Complete alphabetical listing of all technologies, platforms, vendors, and tools
 
 ### AI & Machine Learning Tools
 
+Developing with AI toolsets since 2024.
+
 - **Anthropic:** Claude (AI-assisted code generation and validation)
 - **GitHub Copilot:** AI pair programming
+- **Red Hat Ansible Lightspeed:** AI-generated Ansible playbooks and tasks
+- **Google:** Gemini (AI-assisted code generation and research)
 - **OpenAI:** ChatGPT (operational use for research)
 
 ### Specialty & Legacy Technologies
