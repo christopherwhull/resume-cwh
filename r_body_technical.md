@@ -8,7 +8,7 @@ LA PORTE, INDIANA | UNITED STATES
 
 ## Executive Technical Summary
 
-Senior Network Architect and F5 Subject Matter Expert with 30+ years of hands-on experience architecting, deploying, and operating enterprise-scale infrastructure in highly regulated environments (financial services, healthcare, manufacturing). Proven track record of leading large-scale technical transformations including platform migrations (Appliance → VIPRION → VELOS), automation adoption (Ansible/Terraform IaC), and zero-downtime security modernization initiatives. Direct CIO-level engagement in architectural decision-making, budget planning, and strategic technology roadmaps.
+Senior Network Architect and F5 Subject Matter Expert with 30 years of hands-on experience architecting, deploying, and operating enterprise-scale infrastructure in highly regulated environments (financial services, healthcare, manufacturing). Proven track record of leading large-scale technical transformations including platform migrations (Appliance → VIPRION → VELOS), automation adoption (Ansible/Terraform IaC), and zero-downtime security modernization initiatives. Direct CIO-level engagement in architectural decision-making, budget planning, and strategic technology roadmaps.
 
 **Architecture Scale:** Managed environments supporting 10,000+ servers, 2,000+ virtual IPs across 35+ load balancer clusters, 8,000+ network devices globally, and 200+ international sites with downtime costs exceeding tens of thousands of dollars per minute.
 
@@ -323,13 +323,13 @@ Member of the global team responsible for 8,000 Cisco devices, 2,000 circuits an
 
 ### Principal Architect & Consultant
 
-*On Site Computer Company LLC | Aug 1997 – Dec 2003*
+*On Site Computer Company LLC*
 
 Designed Cisco networks for small and mid-size clients of up to 500 desktops and 20 locations, along with wireless MAN/WAN/LAN links for municipal and corporate customers. Ran a hosting operation for 50 websites and developed web applications on Microsoft and open-source platforms.
 
 ### Independent Consultant
 
-*Various Clients | 1993 – 2010*
+*Various Clients*
 
 Provided expert staff augmentation for clients including Audiotapes.com and Lafarge North America, specializing in F5 support, Cisco architecture review, and VoIP/MPLS deployments.
 
@@ -463,7 +463,7 @@ Provided expert staff augmentation for clients including Audiotapes.com and Lafa
 
 ### Past Certifications
 
-Cisco CCNP, CCDP, CCSP (Security), CCSP (Sales); F5 Certified Product Consultant (v9, v10), F5 Certified System Engineer (v9–v11); Microsoft Certified Engineer (1998), Microsoft Product Specialist (1999)
+Cisco CCNP, CCDP, CCSP (Security), CCSP (Sales); F5 Certified Product Consultant (v9, v10), F5 Certified System Engineer (v9–v11); Microsoft Certified Engineer, Microsoft Product Specialist
 
 ## Technical Toolset Summary
 

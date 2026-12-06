@@ -8,7 +8,7 @@ LA PORTE, INDIANA | UNITED STATES
 
 ## Professional Summary
 
-Senior Network Architect and F5 Subject Matter Expert with 30+ years of experience designing, deploying, and securing enterprise infrastructure. Proven expertise in F5 BIG-IP ecosystem (LTM, GTM, ASM, APM), Cisco ACI/ISE architecture, and network automation using Ansible and Terraform. Adept at bridging legacy operations with modern DevOps practices, leading cross-functional teams in high-stakes migrations, and delivering zero-downtime cutovers in regulated environments.
+Senior Network Architect and F5 Subject Matter Expert with 30 years of experience designing, deploying, and securing enterprise infrastructure. Proven expertise in F5 BIG-IP ecosystem (LTM, GTM, ASM, APM), Cisco ACI/ISE architecture, and network automation using Ansible and Terraform. Adept at bridging legacy operations with modern DevOps practices, leading cross-functional teams in high-stakes migrations, and delivering zero-downtime cutovers in regulated environments.
 
 ## Core Capabilities
 
@@ -161,13 +161,13 @@ Member of the global team responsible for 8,000 Cisco devices, 2,000 circuits an
 
 ### Principal Architect & Consultant
 
-*On Site Computer Company LLC | Aug 1997 – Dec 2003*
+*On Site Computer Company LLC*
 
 Designed Cisco networks for small and mid-size clients of up to 500 desktops and 20 locations, along with wireless MAN/WAN/LAN links for municipal and corporate customers. Ran a hosting operation for 50 websites and developed web applications on Microsoft and open-source platforms.
 
 ### Independent Consultant
 
-*Various Clients | 1993 – 2010*
+*Various Clients*
 
 Provided expert staff augmentation for clients including Audiotapes.com and Lafarge North America, specializing in F5 support, Cisco architecture review, and VoIP/MPLS deployments.
 
@@ -179,8 +179,8 @@ Provided expert staff augmentation for clients including Audiotapes.com and Lafa
 
 - **Juniper:** JNCIA Candidate (Junos OS)
 - **Professional:** Train the Trainer (Learning Tree International)
-- **Additional:** Open Water SCUBA (YMCA, 1993 – Current), Pilot Single Engine Land (FAA, Instrument ongoing since 1999), US SAIL Keelboat Instructor (1995 – Current), CPR and First Aid (YMCA, Current)
+- **Additional:** Open Water SCUBA (YMCA), Pilot, Single Engine Land (FAA; instrument rating in progress), US SAIL Keelboat Instructor, CPR and First Aid (YMCA, Current)
 
 ### Past Certifications
 
-Cisco CCNP, CCDP, CCSP (Security), CCSP (Sales); F5 Certified Product Consultant (v9, v10), F5 Certified System Engineer (v9–v11); Microsoft Certified Engineer (1998), Microsoft Product Specialist (1999)
+Cisco CCNP, CCDP, CCSP (Security), CCSP (Sales); F5 Certified Product Consultant (v9, v10), F5 Certified System Engineer (v9–v11); Microsoft Certified Engineer, Microsoft Product Specialist
